@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f5;
+  color: #18181b;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.pagina {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.search {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border: 1px solid #d4d4d8;
+  border-radius: 10px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.filtro {
+  padding: 10px 16px;
+  border: 1px solid #d4d4d8;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filtro.ativo {
+  background: #18181b;
+  color: white;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+}
+
+.book-cover {
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e4e4e7;
+  font-size: 70px;
+}
+
+.book-info {
+  padding: 18px;
+}
+
+.book-info h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.book-info p {
+  margin: 0 0 12px;
+  color: #71717a;
+}
+
+.rating {
+  margin-bottom: 10px;
+}
+
+.status {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.formulario {
+  width: min(100%, 500px);
+  margin: 0 auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+}
+
+.formulario label {
+  display: block;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.formulario input,
+.formulario select {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid #d4d4d8;
+  border-radius: 8px;
+}
+
+.primary-button {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #18181b;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.detalhes {
+  width: min(100%, 600px);
+  margin: 0 auto;
+  padding: 40px;
+  background: white;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.book-cover.grande {
+  height: 350px;
+}
